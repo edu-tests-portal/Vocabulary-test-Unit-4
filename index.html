@@ -1,0 +1,2396 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="google" content="notranslate">
+<meta name="robots" content="noindex, nofollow">
+<title>Unit 4 · Higher · Variant 1 — Vocabulary Test</title>
+<style>
+  :root {
+    --bg: #eef6e3;
+    --bg2: #e4f0d5;
+    --card: #ffffff;
+    --ink: #2f2a21;
+    --ink2: #615849;
+    --accent: #43892f;
+    --accent-dark: #356d25;
+    --accent-soft: #f2f9ec;
+    --border: #cbdac0;
+    --err: #a12b2b;
+    --err-bg: #fdf0f0;
+    --err-bd: #eababa;
+    --warn: #8a5600;
+    --warn-bg: #fff7e0;
+    --warn-bd: #ebd089;
+    --radius: 12px;
+    --shadow: 0 2px 12px rgba(47, 42, 33, 0.08);
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.55;
+    -webkit-text-size-adjust: 100%;
+    overflow-x: hidden;
+  }
+
+  @media (min-width: 768px) {
+    html, body { font-size: 17px; }
+  }
+
+  /* Print block */
+  @media print {
+    body { display: none !important; }
+  }
+
+  /* Visual Shield: Dynamic personal watermark */
+  #wm-layer {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 40;
+    pointer-events: none;
+    background-repeat: repeat;
+    background-position: 0 0;
+  }
+  body.testing #wm-layer {
+    display: block;
+  }
+
+  /* Visual Shield: Instant privacy veil (no transition) */
+  #privacy-veil {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 90;
+    background: rgba(238, 246, 227, 0.88);
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  body.testing.blurred #app-shell {
+    filter: blur(18px);
+    pointer-events: none;
+    user-select: none;
+  }
+  body.testing.blurred #privacy-veil {
+    display: flex;
+  }
+  .veil-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: 0 12px 34px rgba(47, 42, 33, 0.18);
+    padding: 26px 24px;
+    max-width: 420px;
+    width: 100%;
+    text-align: center;
+  }
+  .veil-card h2 {
+    margin: 0 0 8px;
+    font-size: 1.25rem;
+    color: var(--ink);
+  }
+  .veil-card p {
+    margin: 0;
+    color: var(--ink2);
+    font-size: 0.96rem;
+  }
+
+  /* Screens */
+  .screen { display: none; }
+  .screen.active { display: block; }
+
+  .wrap {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 16px 14px 36px;
+  }
+  body.testing .wrap {
+    padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px));
+  }
+  @media (min-width: 768px) {
+    .wrap { padding: 24px 24px 48px; }
+    body.testing .wrap { padding-bottom: 104px; }
+  }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 20px 18px;
+    margin-bottom: 16px;
+  }
+  @media (min-width: 768px) {
+    .card { padding: 26px 28px; }
+  }
+
+  h1 {
+    margin: 0 0 6px;
+    font-size: 1.45rem;
+    line-height: 1.25;
+  }
+  h2 {
+    margin: 0 0 8px;
+    font-size: 1.2rem;
+    line-height: 1.3;
+  }
+  .subtitle {
+    margin: 0 0 18px;
+    color: var(--ink2);
+    font-size: 0.95rem;
+  }
+
+  .section-tag {
+    display: inline-block;
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent-dark);
+    background: var(--bg2);
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+  }
+
+  .rubric {
+    margin: 0 0 18px;
+    color: var(--ink);
+    font-weight: 500;
+  }
+
+  /* Sticky topbar */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 25;
+    background: var(--bg2);
+    border-bottom: 1px solid var(--border);
+  }
+  .topbar-inner {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 10px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  @media (min-width: 768px) {
+    .topbar-inner { padding: 10px 24px; }
+  }
+  .prog-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .prog-label {
+    font-weight: 700;
+    font-size: 0.98rem;
+  }
+  .prog-sub {
+    font-size: 0.8rem;
+    color: var(--ink2);
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    font-weight: 600;
+  }
+  .timer {
+    font-variant-numeric: tabular-nums;
+    font-weight: 800;
+    font-size: 1.05rem;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: var(--card);
+    border: 1.5px solid var(--border);
+    color: var(--accent-dark);
+    min-height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+  }
+  .timer.urgent {
+    color: var(--err);
+    border-color: var(--err);
+    background: var(--err-bg);
+  }
+  .prog-track {
+    height: 4px;
+    background: #d3e4c2;
+    width: 100%;
+  }
+  .prog-fill {
+    height: 100%;
+    background: var(--accent);
+    width: 20%;
+    transition: width 0.25s ease;
+  }
+
+  /* Banners */
+  .banner {
+    display: none;
+    border-radius: 10px;
+    padding: 10px 14px;
+    margin-bottom: 14px;
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+  .banner.visible { display: block; }
+  .banner-warn {
+    background: var(--warn-bg);
+    color: var(--warn);
+    border: 1px solid var(--warn-bd);
+  }
+  .banner-err {
+    background: var(--err-bg);
+    color: var(--err);
+    border: 1px solid var(--err-bd);
+  }
+
+  /* Forms & inputs (>= 16px to prevent iOS zoom) */
+  .field { margin-bottom: 14px; }
+  .field label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+    font-size: 0.94rem;
+  }
+  .text-input {
+    width: 100%;
+    min-height: 46px;
+    padding: 10px 12px;
+    font-family: inherit;
+    font-size: 16px;
+    color: var(--ink);
+    background: #fff;
+    border: 1.5px solid var(--border);
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+  .text-input:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(67, 137, 47, 0.16);
+  }
+
+  .gap-input {
+    display: inline-block;
+    width: 160px;
+    max-width: 100%;
+    min-height: 44px;
+    padding: 6px 10px;
+    margin: 3px 4px;
+    font-family: inherit;
+    font-size: 16px;
+    color: var(--ink);
+    background: #fbfdf9;
+    border: 1.5px solid var(--border);
+    border-bottom: 2px solid var(--accent);
+    border-radius: 7px;
+    outline: none;
+    vertical-align: baseline;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+  }
+  @media (min-width: 768px) {
+    .gap-input { width: 185px; }
+  }
+  .gap-input.wide {
+    width: 240px;
+    max-width: 100%;
+  }
+  @media (min-width: 768px) {
+    .gap-input.wide { width: 310px; }
+  }
+  .gap-input:focus {
+    border-color: var(--accent);
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(67, 137, 47, 0.16);
+  }
+
+  .gap-label {
+    font-weight: 700;
+    color: var(--accent-dark);
+    margin-right: 3px;
+    white-space: nowrap;
+  }
+
+  /* Rules box */
+  .rules {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin: 18px 0;
+    font-size: 0.93rem;
+  }
+  .rules ul {
+    margin: 0;
+    padding-left: 20px;
+  }
+  .rules li { margin-bottom: 7px; }
+  .rules li:last-child { margin-bottom: 0; }
+
+  .privacy-note {
+    font-size: 0.85rem;
+    color: var(--ink2);
+    margin: 12px 0 16px;
+  }
+
+  .err-msg {
+    color: var(--err);
+    font-size: 0.92rem;
+    font-weight: 600;
+    margin: 8px 0 12px;
+    min-height: 1.2em;
+  }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 11px 22px;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 700;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    touch-action: manipulation;
+    transition: background 0.15s ease, border-color 0.15s ease, transform 0.05s ease;
+    text-decoration: none;
+  }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary {
+    background: var(--accent);
+    color: #fff;
+  }
+  .btn-primary:hover { background: var(--accent-dark); }
+  .btn-secondary {
+    background: var(--bg2);
+    color: var(--ink);
+    border-color: var(--border);
+  }
+  .btn-secondary:hover { background: #d6e7c2; }
+  .btn-full { width: 100%; }
+
+  /* Fixed bottom bar during test */
+  .footbar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 25;
+    background: rgba(238, 246, 227, 0.96);
+    border-top: 1px solid var(--border);
+    padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
+    backdrop-filter: blur(6px);
+  }
+  .footbar-inner {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .foot-count {
+    font-size: 0.88rem;
+    color: var(--ink2);
+    font-weight: 600;
+  }
+
+  /* Visual Shield: Focus Mode (.focus-scope / .q / .q-active) */
+  .item-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .q {
+    padding: 14px 12px;
+    margin: 0 -12px 6px;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    border-bottom-color: #edf3e8;
+    transition: filter 0.16s ease, opacity 0.16s ease, background 0.16s ease, border-color 0.16s ease;
+  }
+  .q:last-child { border-bottom-color: transparent; margin-bottom: 0; }
+
+  .focus-scope .q {
+    filter: blur(4.5px);
+    opacity: 0.72;
+    cursor: pointer;
+  }
+  .focus-scope .q.q-active {
+    filter: none;
+    opacity: 1;
+    cursor: default;
+    background: var(--accent-soft);
+    border-color: var(--border);
+  }
+  .focus-scope .q:not(.q-active) .pill {
+    pointer-events: none;
+  }
+
+  .item-num {
+    font-weight: 700;
+    color: var(--accent-dark);
+    margin-right: 6px;
+  }
+  .def-text { margin-bottom: 8px; }
+
+  /* Exercise 3: Word box + Dialogue + Tap/Click Modal Picker */
+  .word-box {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .word-box-hint {
+    width: 100%;
+    font-size: 0.84rem;
+    color: var(--ink2);
+    margin-bottom: 2px;
+  }
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+    padding: 5px 12px;
+    background: var(--card);
+    color: var(--ink);
+    border: 1.5px solid var(--border);
+    border-radius: 999px;
+    font-size: 0.92rem;
+    font-weight: 600;
+  }
+  .chip.used {
+    text-decoration: line-through;
+    opacity: 0.48;
+    background: var(--bg);
+  }
+
+  .dialogue-turn {
+    margin-bottom: 13px;
+    line-height: 1.85;
+  }
+  .speaker {
+    font-weight: 700;
+    color: var(--ink);
+    margin-right: 6px;
+  }
+  .gap-pick {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 44px;
+    min-width: 148px;
+    max-width: 100%;
+    padding: 6px 12px;
+    margin: 2px 4px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--ink2);
+    background: #fbfdf9;
+    border: 1.5px dashed var(--accent);
+    border-radius: 8px;
+    cursor: pointer;
+    vertical-align: middle;
+    touch-action: manipulation;
+    transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+  }
+  .gap-pick:hover, .gap-pick:focus-visible {
+    background: var(--accent-soft);
+    border-style: solid;
+    outline: none;
+  }
+  .gap-pick.filled {
+    color: var(--ink);
+    background: var(--accent-soft);
+    border-style: solid;
+    border-color: var(--accent);
+  }
+  .gap-pick-tag {
+    font-weight: 800;
+    color: var(--accent-dark);
+    font-size: 0.9rem;
+  }
+
+  /* Exercise 4: Key Word Transformations */
+  .example-box {
+    background: var(--bg);
+    border-left: 4px solid var(--accent);
+    border-radius: 8px;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    font-size: 0.94rem;
+  }
+  .example-label {
+    font-weight: 700;
+    color: var(--accent-dark);
+    text-transform: uppercase;
+    font-size: 0.78rem;
+    letter-spacing: 0.05em;
+    margin-bottom: 4px;
+  }
+  .kw-pill {
+    display: inline-block;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    font-size: 0.88rem;
+    color: var(--ink);
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 3px 10px;
+    margin: 6px 0;
+  }
+  .t-sentence {
+    margin: 4px 0;
+    line-height: 1.75;
+  }
+  .word-counter {
+    font-size: 0.84rem;
+    color: var(--ink2);
+    margin-top: 5px;
+  }
+  .word-counter.ok { color: var(--accent-dark); font-weight: 600; }
+  .word-counter.bad { color: var(--err); font-weight: 600; }
+
+  /* Exercise 5: Open Cloze */
+  .cloze-title {
+    font-size: 1.15rem;
+    font-weight: 800;
+    margin: 0 0 2px;
+  }
+  .cloze-byline {
+    font-size: 0.9rem;
+    color: var(--ink2);
+    margin: 0 0 16px;
+  }
+  .cloze-para {
+    margin: 0 0 16px;
+    line-height: 1.95;
+  }
+  .cloze-para:last-child { margin-bottom: 0; }
+
+  /* Modals */
+  .modal-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(47, 42, 33, 0.48);
+    z-index: 60;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal {
+    background: var(--card);
+    border-radius: var(--radius);
+    max-width: 460px;
+    width: 100%;
+    max-height: 86vh;
+    overflow-y: auto;
+    padding: 22px 20px;
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.22);
+  }
+  .modal h3 {
+    margin: 0 0 10px;
+    font-size: 1.12rem;
+  }
+  .modal p {
+    margin: 0 0 16px;
+    color: var(--ink2);
+    font-size: 0.95rem;
+  }
+  .modal-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+  }
+  .modal-actions .btn { flex: 1 1 130px; }
+
+  /* Picker list inside modal */
+  .picker-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .picker-opt {
+    width: 100%;
+    min-height: 46px;
+    padding: 10px 14px;
+    border-radius: 9px;
+    border: 1.5px solid var(--border);
+    background: #fff;
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    touch-action: manipulation;
+  }
+  .picker-opt:hover {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+  }
+  .picker-opt.selected {
+    border-color: var(--accent);
+    background: var(--bg2);
+    color: var(--accent-dark);
+  }
+  .picker-opt.used-elsewhere {
+    opacity: 0.65;
+  }
+  .picker-badge {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--ink2);
+    background: var(--bg);
+    padding: 2px 8px;
+    border-radius: 999px;
+  }
+  .picker-clear {
+    width: 100%;
+    min-height: 44px;
+    padding: 9px 14px;
+    border-radius: 9px;
+    border: 1.5px solid var(--err-bd);
+    background: var(--err-bg);
+    color: var(--err);
+    font-family: inherit;
+    font-size: 0.94rem;
+    font-weight: 700;
+    cursor: pointer;
+    margin-bottom: 10px;
+  }
+
+  /* Status screens */
+  .status-box {
+    text-align: center;
+    padding: 32px 20px;
+  }
+  .status-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    margin: 0 auto 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.65rem;
+    font-weight: 800;
+  }
+  .status-icon.ok { background: var(--bg2); color: var(--accent-dark); }
+  .status-icon.err { background: var(--err-bg); color: var(--err); }
+
+  .spinner {
+    width: 44px;
+    height: 44px;
+    border: 4px solid var(--bg2);
+    border-top-color: var(--accent);
+    border-radius: 50%;
+    margin: 0 auto 16px;
+    animation: spin 0.85s linear infinite;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  .meta-pill {
+    display: inline-block;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 9px 14px;
+    margin-top: 10px;
+    font-size: 0.92rem;
+    color: var(--ink2);
+  }
+  .failed-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 18px;
+  }
+  .copy-feedback {
+    font-size: 0.92rem;
+    color: var(--accent-dark);
+    font-weight: 600;
+    margin-top: 10px;
+    min-height: 1.2em;
+  }
+  .manual-ta {
+    width: 100%;
+    min-height: 160px;
+    padding: 10px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 14px;
+    border: 1.5px solid var(--border);
+    border-radius: 8px;
+    color: var(--ink);
+    margin-bottom: 12px;
+  }
+
+  /* Prompt copy protection while keeping inputs editable */
+  .noselect {
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+  }
+  .noselect input,
+  .noselect textarea {
+    -webkit-user-select: text;
+    user-select: text;
+    -webkit-touch-callout: default;
+  }
+</style>
+</head>
+<body>
+
+<!-- Visual Shield: Personal Watermark -->
+<div id="wm-layer" aria-hidden="true"></div>
+
+<!-- Visual Shield: Instant Privacy Veil -->
+<div id="privacy-veil" role="alertdialog" aria-modal="true" aria-label="Test paused">
+  <div class="veil-card">
+    <h2>Test paused</h2>
+    <p>Return to this window to continue your test.</p>
+  </div>
+</div>
+
+<div id="app-shell">
+  <!-- SCREEN 1: START -->
+  <div id="screen-start" class="screen active">
+    <div class="wrap">
+      <div class="card">
+        <span class="section-tag">Unit 4 · Higher · Variant 1</span>
+        <h1>Vocabulary Test</h1>
+        <p class="subtitle">35 points · 5 exercises · 35 minutes</p>
+
+        <form id="start-form" novalidate>
+          <div class="field">
+            <label for="inp-first">First name</label>
+            <input id="inp-first" class="text-input" type="text" required autocomplete="given-name" placeholder="Enter your first name">
+          </div>
+          <div class="field">
+            <label for="inp-last">Surname</label>
+            <input id="inp-last" class="text-input" type="text" required autocomplete="family-name" placeholder="Enter your surname">
+          </div>
+          <div class="field">
+            <label for="inp-group">Group / Class</label>
+            <input id="inp-group" class="text-input" type="text" required autocomplete="off" placeholder="e.g. 10A">
+          </div>
+
+          <div class="rules">
+            <ul>
+              <li><strong>Time limit:</strong> 35 minutes. The timer runs continuously once you click <em>Start Test</em> and submits your work automatically at 00:00.</li>
+              <li><strong>One-way navigation:</strong> You complete one exercise per screen and cannot go back to previous exercises.</li>
+              <li><strong>Spelling:</strong> Check your spelling and hyphenation carefully before moving on.</li>
+              <li><strong>Academic integrity:</strong> Stay on this test window. Switching tabs, pasting text, or splitting the screen is recorded and reported to your teacher.</li>
+              <li><strong>Single attempt:</strong> You have one attempt at this test on this device.</li>
+            </ul>
+          </div>
+
+          <p class="privacy-note">Your name, group, and answers are sent directly to your teacher for marking.</p>
+          <div id="start-err" class="err-msg" role="alert"></div>
+          <button type="submit" class="btn btn-primary btn-full">Start Test</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCREEN 2: TEST -->
+  <div id="screen-test" class="screen noselect">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="prog-info">
+          <span id="ex-indicator" class="prog-label">Exercise 1 of 5</span>
+          <span id="ex-section-sub" class="prog-sub">VOCABULARY</span>
+        </div>
+        <div id="timer-display" class="timer" aria-live="off">35:00</div>
+      </div>
+      <div class="prog-track"><div id="prog-fill" class="prog-fill"></div></div>
+    </header>
+
+    <div class="wrap">
+      <div id="time-warn" class="banner banner-warn" role="status">
+        5 minutes remaining — please finish your remaining answers soon.
+      </div>
+      <div id="focus-warn" class="banner banner-err" role="status">
+        Please stay on the test window. Leaving this page is recorded and reported to your teacher.
+      </div>
+      <div id="exercise-host" class="card"></div>
+    </div>
+
+    <div class="footbar">
+      <div class="footbar-inner">
+        <span id="foot-count" class="foot-count">Answered: 0 / 7</span>
+        <button id="btn-next" type="button" class="btn btn-primary">Next exercise &#8594;</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCREEN 3: SENDING -->
+  <div id="screen-sending" class="screen">
+    <div class="wrap">
+      <div class="card status-box">
+        <div class="spinner" aria-hidden="true"></div>
+        <h2>Sending your answers…</h2>
+        <p class="subtitle">Please keep this page open until confirmation appears.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCREEN 4: DONE -->
+  <div id="screen-done" class="screen">
+    <div class="wrap">
+      <div class="card status-box">
+        <div class="status-icon ok" aria-hidden="true">&#10003;</div>
+        <h2>Test submitted</h2>
+        <p>Your answers have been recorded and sent to your teacher for marking.</p>
+        <div id="done-meta" class="meta-pill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCREEN 5: FAILED / RECOVERY -->
+  <div id="screen-failed" class="screen">
+    <div class="wrap">
+      <div class="card status-box">
+        <div class="status-icon err" aria-hidden="true">!</div>
+        <h2>Could not send automatically</h2>
+        <p>Please check your internet connection and tap <strong>Try again</strong>, or tap <strong>Copy my answers</strong> and send the copied code directly to your teacher.</p>
+        <div class="failed-actions">
+          <button id="btn-retry" type="button" class="btn btn-primary btn-full">Try again</button>
+          <button id="btn-copy-ans" type="button" class="btn btn-secondary btn-full">Copy my answers</button>
+        </div>
+        <div id="copy-feedback" class="copy-feedback" role="status"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCREEN 6: BLOCKED -->
+  <div id="screen-blocked" class="screen">
+    <div class="wrap">
+      <div class="card status-box">
+        <div class="status-icon ok" aria-hidden="true">&#10003;</div>
+        <h2>Test already completed</h2>
+        <p>This test can only be taken once on this device.</p>
+        <div id="blocked-meta" class="meta-pill"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CONFIRMATION MODAL (NEXT / SUBMIT) -->
+<div id="confirm-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal">
+    <h3 id="modal-title">Continue to the next exercise?</h3>
+    <p id="modal-body"></p>
+    <div class="modal-actions">
+      <button id="modal-cancel" type="button" class="btn btn-secondary">Stay here</button>
+      <button id="modal-confirm" type="button" class="btn btn-primary">Continue</button>
+    </div>
+  </div>
+</div>
+
+<!-- EXERCISE 3 MODAL PICKER -->
+<div id="picker-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="picker-title">
+  <div class="modal">
+    <h3 id="picker-title">Choose a word or phrase for gap (a)</h3>
+    <div id="picker-list" class="picker-list"></div>
+    <button id="picker-clear" type="button" class="picker-clear" style="display:none;">Clear this gap</button>
+    <div class="modal-actions">
+      <button id="picker-cancel" type="button" class="btn btn-secondary btn-full">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<!-- MANUAL COPY FALLBACK MODAL (iOS / iPadOS) -->
+<div id="copy-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="copy-modal-title">
+  <div class="modal">
+    <h3 id="copy-modal-title">Copy your answer code</h3>
+    <p>Select all text below, copy it, and send it to your teacher.</p>
+    <textarea id="copy-modal-ta" class="manual-ta" readonly></textarea>
+    <div class="modal-actions">
+      <button id="copy-modal-select" type="button" class="btn btn-secondary">Select all</button>
+      <button id="copy-modal-close" type="button" class="btn btn-primary">Close</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* =========================================================================
+     CONFIGURATION (WEB v2.3 ZERO-KEY · 6-FIELD GOOGLE FORM CONTRACT)
+     ========================================================================= */
+  var CONFIG = {
+    TEST_ID: 'Unit 4 Higher V1',
+    TEST_TITLE: 'Unit 4 · Higher · Variant 1 — Vocabulary Test',
+    MINUTES: 35,
+    AWAY_MIN_MS: 2000,
+    STORE_PROG: 'voc_u4_h_v1_prog',
+    STORE_DONE: 'voc_u4_h_v1_done',
+    STORE_ATT:  'voc_u4_h_v1_att',
+    STORE_PEND: 'voc_u4_h_v1_pend',
+    RESET_PARAM: 'teacher',
+    RESET_VALUE: 'reset',
+    FORM_ACTION: 'https://docs.google.com/forms/d/e/1FAIpQLScPghkE5PCjy4riXkTnVUviA9QUSmBgYtyKkVJfOcwJH4Bcrg/formResponse',
+    ENTRY: {
+      firstName:  'entry.564258382',
+      surname:    'entry.1814599364',
+      group:      'entry.1958830615',
+      testScore:  'entry.1927994759',
+      testErrors: 'entry.1034936121',
+      integrity:  'entry.1184013758'
+    }
+  };
+
+  /* =========================================================================
+     VISIBLE TEST DATA (ZERO-KEY: NO ANSWERS, NO HASHES, NO TEXTBOOK NAMES)
+     ========================================================================= */
+  var DATA = [
+    {
+      num: 1,
+      type: 'lines',
+      section: 'VOCABULARY',
+      title: 'Exercise 1',
+      rubric: 'Complete the sentences with the correct personality and character words. Use words from the Unit 4 wordlist.',
+      focusMode: true,
+      shuffleItems: true,
+      items: [
+        { id: '1.1', text: 'Even after being elected team captain, Sarah stayed completely {{gap}} and never boasted about it.' },
+        { id: '1.2', text: 'It was hard to debate with Patricia because she is too {{gap}} to accept another viewpoint.' },
+        { id: '1.3', text: 'Our new art tutor is wonderfully {{gap}}; she never stresses about deadlines and stays totally unhurried.' },
+        { id: '1.4', text: 'Whenever the sound system fails before a show, everyone calls Michael because he is {{gap}} and finds a fix.' },
+        { id: '1.5', text: 'Instead of spending all her wages on festival tickets, Sarah made the {{gap}} choice to save half.' },
+        { id: '1.6', text: 'Unlike his quiet cousin, David is very {{gap}} and easily starts conversations with new classmates.' },
+        { id: '1.7', text: 'Despite failing his driving test twice, Michael stayed {{gap}} and bounced back with even greater determination.' }
+      ]
+    },
+    {
+      num: 2,
+      type: 'defs',
+      section: 'VOCABULARY',
+      title: 'Exercise 2',
+      rubric: 'Write the correct word or phrase for each definition. Use words from the Unit 4 wordlist.',
+      focusMode: true,
+      shuffleItems: true,
+      items: [
+        { id: '2.1', def: 'A person who studies and writes about events from the past.' },
+        { id: '2.2', def: 'Describing someone who lacks confidence and worries constantly about what other people think of them.' },
+        { id: '2.3', def: 'Someone at a crowded gathering who stands alone near the edge because they feel too awkward to join conversations.' },
+        { id: '2.4', def: 'Describing someone who thinks only about their own advantage and does not care about other people\u2019s feelings.' },
+        { id: '2.5', def: 'A person who designs and builds a completely new device or process for the first time.' },
+        { id: '2.6', def: 'Describing someone who acts suddenly without stopping to think about the possible consequences.' },
+        { id: '2.7', def: 'To perform exceptionally well when facing a difficult or important challenge.' }
+      ]
+    },
+    {
+      num: 3,
+      type: 'chips',
+      section: 'VOCABULARY',
+      title: 'Exercise 3',
+      rubric: 'Complete the dialogue with the words and phrases in the box. There are two extra items which you do not need to use.',
+      focusMode: false,
+      shuffleBox: true,
+      box: [
+        { id: 'c1', label: 'greater freedom' },
+        { id: 'c2', label: 'a social butterfly' },
+        { id: 'c3', label: 'stay calm' },
+        { id: 'c4', label: 'a party animal' },
+        { id: 'c5', label: 'bring to the table' },
+        { id: 'c6', label: 'sheer boredom' },
+        { id: 'c7', label: 'relate to' },
+        { id: 'c8', label: 'a great laugh' },
+        { id: 'c9', label: 'total relaxation' }
+      ],
+      gapIds: ['3.a', '3.b', '3.c', '3.d', '3.e', '3.f', '3.g'],
+      turns: [
+        { sp: 'Sarah', text: 'Have you seen the committee list for our college drama club? I\u2019m not sure how well we\u2019ll work together.' },
+        { sp: 'David', text: 'Why? It looks like a great mix to me! First, we\u2019ve got Patricia \u2014 she\u2019s such {{a}} that every rehearsal feels like a comedy show.' },
+        { sp: 'Sarah', text: 'True, and she\u2019s also {{b}} who chats with everyone across sixth form, so she\u2019ll easily sell tickets for opening night.' },
+        { sp: 'David', text: 'Exactly. I actually joined backstage last autumn out of {{c}}, because I had nothing to do on Tuesday evenings, and now I love it.' },
+        { sp: 'Sarah', text: 'Same here! Plus our drama tutor is giving us {{d}} to write our own scenes this term instead of sticking strictly to old scripts.' },
+        { sp: 'David', text: 'That\u2019s brilliant. And Michael has plenty of sharp lighting ideas he can {{e}} when we start staging the final act.' },
+        { sp: 'Sarah', text: 'Definitely. Just remember that after opening night we\u2019ll both need a full weekend of {{f}} before mock exams begin.' },
+        { sp: 'David', text: 'You\u2019re not wrong! Still, I enjoy helping behind the curtain \u2014 I can easily {{g}} the nervous actors waiting for their cue.' },
+        { sp: 'Sarah', text: 'That makes sense. Every production needs steady people backstage as well as performers out front.' },
+        { sp: 'David', text: 'Agreed! Let\u2019s grab a coffee after class and look through the rehearsal schedule together.' }
+      ]
+    },
+    {
+      num: 4,
+      type: 'transform',
+      section: 'USE OF ENGLISH',
+      title: 'Exercise 4',
+      rubric: 'Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. Use between two and five words.',
+      focusMode: true,
+      shuffleItems: true,
+      example: {
+        first: 'David can fix almost any broken laptop because he is so intelligent.',
+        kw: 'CLEVER',
+        before: 'David is ',
+        answer: 'clever enough to fix',
+        after: ' almost any broken laptop.'
+      },
+      items: [
+        {
+          id: '4.1',
+          first: 'Michael likes reading wildlife magazines much more than watching reality TV.',
+          kw: 'PREFERENCE',
+          second: 'Michael {{gap}} reading wildlife magazines over watching reality TV.'
+        },
+        {
+          id: '4.2',
+          first: 'When you manage a long project, you should focus on the overall goal and not worry about tiny details.',
+          kw: 'PICTURE',
+          second: 'When you manage a long project, you should {{gap}} and not worry about tiny details.'
+        },
+        {
+          id: '4.3',
+          first: 'Nobody warned me that Sarah reacts so badly to any criticism.',
+          kw: 'SENSITIVITY',
+          second: 'Nobody warned me {{gap}} criticism.'
+        },
+        {
+          id: '4.4',
+          first: 'When he stepped into the crowded hall, David\u2019s cheeks turned bright red because he felt so timid.',
+          kw: 'SHYNESS',
+          second: 'David\u2019s cheeks turned bright {{gap}} when he stepped into the crowded hall.'
+        },
+        {
+          id: '4.5',
+          first: 'You cannot trust Michael at all when it comes to keeping plans confidential.',
+          kw: 'UNTRUSTWORTHY',
+          second: 'Michael {{gap}} when it comes to keeping plans confidential.'
+        },
+        {
+          id: '4.6',
+          first: 'During the college debate, Patricia confidently captured everyone\u2019s attention with her opening speech.',
+          kw: 'STAGE',
+          second: 'During the college debate, Patricia confidently {{gap}} with her opening speech.'
+        }
+      ]
+    },
+    {
+      num: 5,
+      type: 'cloze',
+      section: 'USE OF ENGLISH',
+      title: 'Exercise 5',
+      rubric: 'Read the text below and think of the word that best fits each gap. Use only one word in each gap (a hyphenated word counts as one word). Every answer is a word from the Unit 4 wordlist.',
+      focusMode: false,
+      titleText: 'Why Being Quiet Is My Superpower',
+      byline: 'Sarah, 17, Manchester',
+      gapIds: ['5.a', '5.b', '5.c', '5.d', '5.e', '5.f', '5.g', '5.h'],
+      paragraphs: [
+        'For years, I believed only the boldest speakers in sixth form could make a lasting impact. I have never felt anxious around classmates, yet I have always been an {{a}} student who recharges alone rather than in noisy crowds. My friends\u2019 weekend invitations are {{b}} \u2013 I couldn\u2019t begin to count them \u2013 but I am happier sketching at home. Last term, our tutor asked me to run a college workshop on how artistic {{c}} helps designers solve tough problems. At first, I worried that facing forty people would break my {{d}} and make me lose track of my notes. I almost asked to swap roles.',
+        'As I planned my slides, however, I realised the thoughtful side of my {{e}} gave me a real advantage. On the morning of the workshop, I stepped forward, took a breath, and spoke steadily throughout. I listened carefully to every question before answering. After the talk, our tutor invited me to become her workshop {{f}} next term, helping her organise materials for younger students. That morning proved careful listening offers a powerful {{g}} to dominating every discussion. Nowadays, I know an effective {{h}} does not need to shout to guide a group. You can stay true to your own character and still succeed.'
+      ]
+    }
+  ];
+
+  /* =========================================================================
+     DEVICE DETECTION (WEB v2.2 CROSS-PLATFORM + iPAD FIX)
+     ========================================================================= */
+  var PRIMARY_TOUCH = !!(
+    window.matchMedia &&
+    window.matchMedia('(pointer: coarse)').matches &&
+    !window.matchMedia('(pointer: fine)').matches
+  );
+
+  function detectDeviceInfo() {
+    var ua = navigator.userAgent || '';
+    var platform = navigator.platform || '';
+    var mtp = navigator.maxTouchPoints || 0;
+
+    var isIPad = /iPad/i.test(ua) || (platform === 'MacIntel' && mtp > 1);
+    var isIPhone = /iPhone|iPod/i.test(ua);
+    var isAndroid = /Android/i.test(ua);
+    var isHarmony = /HarmonyOS|HMSCore/i.test(ua);
+    var isTablet = isIPad || ((isAndroid || isHarmony) && !/Mobile/i.test(ua));
+    var isPhone = isIPhone || ((isAndroid || isHarmony) && /Mobile/i.test(ua));
+
+    var kind = isPhone ? 'телефон' : (isTablet ? 'планшет' : 'компьютер');
+    if (PRIMARY_TOUCH && kind === 'компьютер') {
+      kind = Math.min(screen.width || 0, screen.height || 0) >= 600 ? 'планшет' : 'телефон';
+    }
+
+    var os = 'другая ОС';
+    if (isIPad) os = 'iPadOS';
+    else if (isIPhone) os = 'iOS';
+    else if (isHarmony) os = 'HarmonyOS';
+    else if (isAndroid) os = 'Android';
+    else if (/Windows/i.test(ua)) os = 'Windows';
+    else if (/Mac OS X|Macintosh/i.test(ua)) os = 'macOS';
+    else if (/CrOS/i.test(ua)) os = 'ChromeOS';
+    else if (/Linux/i.test(ua)) os = 'Linux';
+
+    var browser = 'браузер';
+    if (/HuaweiBrowser/i.test(ua)) browser = 'Huawei Browser';
+    else if (/YaBrowser/i.test(ua)) browser = 'Яндекс Браузер';
+    else if (/EdgA?|EdgiOS/i.test(ua)) browser = 'Edge';
+    else if (/OPR|Opera/i.test(ua)) browser = 'Opera';
+    else if (/Firefox|FxiOS/i.test(ua)) browser = 'Firefox';
+    else if (/Chrome|CriOS/i.test(ua)) browser = 'Chrome';
+    else if (/Safari/i.test(ua)) browser = 'Safari';
+
+    return kind + ' (' + os + ', ' + browser + ')';
+  }
+
+  /* =========================================================================
+     STATE & STORAGE HELPERS
+     ========================================================================= */
+  var S = null;
+  var timerHandle = null;
+  var submitting = false;
+  var activePickerGapId = null;
+  var screenEnteredAt = 0;
+  var awayStartedAt = 0;
+  var pageHiddenAt = 0;
+  var lastResizeW = window.innerWidth;
+  var splitLoggedAt = 0;
+  var devtoolsLoggedAt = 0;
+  var lastPayload = null;
+  var lastEncodedToken = '';
+
+  function freshState() {
+    return {
+      firstName: '',
+      surname: '',
+      group: '',
+      attempt: 1,
+      exIndex: 0,
+      answers: {},
+      orders: {},
+      startedAt: 0,
+      submittedAt: 0,
+      autoSubmitted: false,
+      reloads: 0,
+      screenMs: [0, 0, 0, 0, 0],
+      awayEvents: [],
+      pasteCount: 0,
+      copyCount: 0,
+      printCount: 0,
+      splitCount: 0,
+      devtoolsCount: 0,
+      burstCount: 0,
+      initWinW: window.innerWidth
+    };
+  }
+
+  function safeGet(k) {
+    try { return window.localStorage.getItem(k); } catch (e) { return null; }
+  }
+  function safeSet(k, v) {
+    try { window.localStorage.setItem(k, v); } catch (e) {}
+  }
+  function safeDel(k) {
+    try { window.localStorage.removeItem(k); } catch (e) {}
+  }
+
+  function flushScreenTime() {
+    if (!S || !S.startedAt || !screenEnteredAt) return;
+    var now = Date.now();
+    var delta = Math.max(0, now - screenEnteredAt);
+    S.screenMs[S.exIndex] = (S.screenMs[S.exIndex] || 0) + delta;
+    screenEnteredAt = now;
+  }
+
+  function saveProgress() {
+    if (!S || !S.startedAt) return;
+    safeSet(CONFIG.STORE_PROG, JSON.stringify(S));
+  }
+
+  /* =========================================================================
+     UTILS: ESCAPING, BASE64 UTF-8, TIME FORMATTING, SHUFFLE
+     ========================================================================= */
+  function escHtml(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function escXml(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&apos;');
+  }
+
+  function encodeUtf8Base64(str) {
+    if (typeof TextEncoder === 'function') {
+      var bytes = new TextEncoder().encode(str);
+      var bin = '';
+      for (var i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+      return btoa(bin);
+    }
+    return btoa(unescape(encodeURIComponent(str)));
+  }
+
+  function pad2(n) { return n < 10 ? '0' + n : '' + n; }
+
+  function fmtDate(ts) {
+    var d = new Date(ts);
+    return pad2(d.getDate()) + '.' + pad2(d.getMonth() + 1) + '.' + d.getFullYear();
+  }
+
+  function fmtHM(ts) {
+    var d = new Date(ts);
+    return pad2(d.getHours()) + ':' + pad2(d.getMinutes());
+  }
+
+  function fmtDurSec(totalSec) {
+    var s = Math.max(1, Math.round(totalSec));
+    if (s < 60) return s + ' с';
+    var m = Math.floor(s / 60);
+    var r = s % 60;
+    return r ? (m + ' мин ' + r + ' с') : (m + ' мин');
+  }
+
+  function fmtExMs(ms) {
+    var totalSec = Math.max(0, Math.round((ms || 0) / 1000));
+    var m = Math.floor(totalSec / 60);
+    var s = totalSec % 60;
+    return m + 'м ' + pad2(s) + 'с';
+  }
+
+  function pluralRaz(n) {
+    var m10 = n % 10, m100 = n % 100;
+    if (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) return n + ' раза';
+    return n + ' раз';
+  }
+
+  function fisherYates(arr) {
+    var a = arr.slice();
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var tmp = a[i];
+      a[i] = a[j];
+      a[j] = tmp;
+    }
+    return a;
+  }
+
+  function getStableOrder(key, length) {
+    if (!S.orders) S.orders = {};
+    if (Array.isArray(S.orders[key]) && S.orders[key].length === length) {
+      return S.orders[key];
+    }
+    var idxs = [];
+    for (var i = 0; i < length; i++) idxs.push(i);
+    S.orders[key] = fisherYates(idxs);
+    saveProgress();
+    return S.orders[key];
+  }
+
+  function countWords(str) {
+    var clean = String(str || '').trim().replace(/\s+/g, ' ');
+    if (!clean) return 0;
+    return clean.split(' ').length;
+  }
+
+  /* =========================================================================
+     VISUAL SHIELD: DYNAMIC PERSONAL WATERMARK (#wm-layer)
+     ========================================================================= */
+  function buildWatermark() {
+    if (!S) return;
+    var label = (S.surname + ' ' + S.firstName + ' \u00b7 ' + S.group + ' \u00b7 #' + S.attempt).trim();
+    var safeText = escXml(label);
+    var svg =
+      '<svg xmlns="http://www.w3.org/2000/svg" width="320" height="210" viewBox="0 0 320 210">' +
+        '<g stroke="#2f2a21" stroke-opacity="0.035" stroke-width="1">' +
+          '<line x1="0" y1="210" x2="320" y2="0"/>' +
+          '<line x1="-160" y1="210" x2="160" y2="0"/>' +
+          '<line x1="160" y1="210" x2="480" y2="0"/>' +
+        '</g>' +
+        '<text x="160" y="108" text-anchor="middle" transform="rotate(-24 160 108)" ' +
+          'font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif" ' +
+          'font-size="14" font-weight="600" fill="#2f2a21" fill-opacity="0.07">' +
+          safeText +
+        '</text>' +
+      '</svg>';
+    var uri = 'url("data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg) + '")';
+    document.getElementById('wm-layer').style.backgroundImage = uri;
+  }
+
+  /* =========================================================================
+     SCREEN SWITCHING
+     ========================================================================= */
+  function showScreen(name) {
+    var ids = ['start', 'test', 'sending', 'done', 'failed', 'blocked'];
+    ids.forEach(function (id) {
+      var el = document.getElementById('screen-' + id);
+      if (el) el.classList.toggle('active', id === name);
+    });
+    var isTesting = (name === 'test');
+    document.body.classList.toggle('testing', isTesting);
+    if (!isTesting) {
+      document.body.classList.remove('blurred');
+    } else {
+      buildWatermark();
+    }
+    window.scrollTo(0, 0);
+  }
+
+  /* =========================================================================
+     EXERCISE RENDERING & INTERACTIONS
+     ========================================================================= */
+  function getExerciseIds(ex) {
+    if (ex.gapIds) return ex.gapIds;
+    return ex.items.map(function (it) { return it.id; });
+  }
+
+  function updateFootCounter() {
+    if (!S) return;
+    var ex = DATA[S.exIndex];
+    var ids = getExerciseIds(ex);
+    var filled = 0;
+    ids.forEach(function (id) {
+      if (String(S.answers[id] || '').trim() !== '') filled++;
+    });
+    document.getElementById('foot-count').textContent = 'Answered: ' + filled + ' / ' + ids.length;
+  }
+
+  function inputAttrs(id) {
+    return 'data-id="' + escHtml(id) + '" ' +
+      'spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" ' +
+      'data-gramm="false" data-gramm_editor="false" data-enable-grammarly="false" data-lt-active="false" ' +
+      'aria-label="Answer ' + escHtml(id) + '"';
+  }
+
+  function makeGapInput(id, labelLetter, extraClass) {
+    var val = escHtml(S.answers[id] || '');
+    var cls = 'gap-input' + (extraClass ? ' ' + extraClass : '');
+    var prefix = labelLetter ? '<span class="gap-label">(' + escHtml(labelLetter) + ')</span>' : '';
+    return prefix + '<input type="text" class="' + cls + '" value="' + val + '" ' + inputAttrs(id) + '>';
+  }
+
+  function fillGaps(template, idOrPrefix, extraClass) {
+    return template.replace(/\{\{([a-z]+)\}\}/g, function (_, tok) {
+      if (tok === 'gap') return makeGapInput(idOrPrefix, null, extraClass);
+      return makeGapInput(idOrPrefix + '.' + tok, tok, extraClass);
+    });
+  }
+
+  function chipLabelById(ex, cid) {
+    for (var i = 0; i < ex.box.length; i++) {
+      if (ex.box[i].id === cid) return ex.box[i].label;
+    }
+    return '';
+  }
+
+  function updateEx3Visuals(ex) {
+    var usedMap = {};
+    ex.gapIds.forEach(function (gid) {
+      var cid = S.answers[gid];
+      if (cid) usedMap[cid] = gid.split('.')[1];
+    });
+    document.querySelectorAll('#exercise-host .chip').forEach(function (ch) {
+      var cid = ch.getAttribute('data-cid');
+      ch.classList.toggle('used', !!usedMap[cid]);
+    });
+    document.querySelectorAll('#exercise-host .gap-pick').forEach(function (btn) {
+      var gid = btn.getAttribute('data-gid');
+      var letter = gid.split('.')[1];
+      var cid = S.answers[gid] || '';
+      var lbl = cid ? chipLabelById(ex, cid) : 'Choose\u2026';
+      btn.classList.toggle('filled', !!cid);
+      btn.innerHTML = '<span class="gap-pick-tag">(' + escHtml(letter) + ')</span> ' + escHtml(lbl);
+    });
+  }
+
+  function updateWordCounter(id, val) {
+    var el = document.getElementById('wc-' + id.replace('.', '-'));
+    if (!el) return;
+    var n = countWords(val);
+    if (n === 0) {
+      el.textContent = '0 words (use 2\u20135 words)';
+      el.className = 'word-counter';
+    } else if (n >= 2 && n <= 5) {
+      el.textContent = n + ' words (OK)';
+      el.className = 'word-counter ok';
+    } else {
+      el.textContent = n + (n === 1 ? ' word' : ' words') + ' \u2014 use between 2 and 5 words';
+      el.className = 'word-counter bad';
+    }
+  }
+
+  function renderExercise() {
+    var ex = DATA[S.exIndex];
+    screenEnteredAt = Date.now();
+
+    document.getElementById('ex-indicator').textContent = 'Exercise ' + ex.num + ' of ' + DATA.length;
+    document.getElementById('ex-section-sub').textContent = ex.section;
+    document.getElementById('prog-fill').style.width = ((S.exIndex + 1) / DATA.length * 100) + '%';
+
+    var nextBtn = document.getElementById('btn-next');
+    nextBtn.innerHTML = S.exIndex === DATA.length - 1 ? 'Finish and submit' : 'Next exercise &#8594;';
+
+    var host = document.getElementById('exercise-host');
+    var html = '<span class="section-tag">' + escHtml(ex.section) + '</span>' +
+      '<h2>' + escHtml(ex.title) + '</h2>' +
+      '<p class="rubric">' + escHtml(ex.rubric) + '</p>';
+
+    if (ex.type === 'lines') {
+      var ord1 = getStableOrder('ex1', ex.items.length);
+      html += '<ol class="item-list focus-scope">';
+      ord1.forEach(function (origIdx, pos) {
+        var it = ex.items[origIdx];
+        html += '<li class="q' + (pos === 0 ? ' q-active' : '') + '">' +
+          '<span class="item-num">' + (pos + 1) + '.</span>' +
+          fillGaps(it.text, it.id, '') +
+          '</li>';
+      });
+      html += '</ol>';
+    } else if (ex.type === 'defs') {
+      var ord2 = getStableOrder('ex2', ex.items.length);
+      html += '<ol class="item-list focus-scope">';
+      ord2.forEach(function (origIdx, pos) {
+        var it = ex.items[origIdx];
+        var val = escHtml(S.answers[it.id] || '');
+        html += '<li class="q' + (pos === 0 ? ' q-active' : '') + '">' +
+          '<div class="def-text"><span class="item-num">' + (pos + 1) + '.</span>' + escHtml(it.def) + '</div>' +
+          '<input type="text" class="text-input" value="' + val + '" placeholder="Type your answer" ' + inputAttrs(it.id) + '>' +
+          '</li>';
+      });
+      html += '</ol>';
+    } else if (ex.type === 'chips') {
+      var boxOrd = getStableOrder('ex3_box', ex.box.length);
+      html += '<div class="word-box" role="group" aria-label="Word box">' +
+        '<div class="word-box-hint">Tap any gap (a)\u2013(g) in the dialogue below to choose a phrase from this box.</div>';
+      boxOrd.forEach(function (idx) {
+        var ch = ex.box[idx];
+        html += '<span class="chip" data-cid="' + escHtml(ch.id) + '">' + escHtml(ch.label) + '</span>';
+      });
+      html += '</div>';
+
+      ex.turns.forEach(function (turn) {
+        var rendered = turn.text.replace(/\{\{([a-g])\}\}/g, function (_, letter) {
+          var gid = '3.' + letter;
+          return '<button type="button" class="gap-pick" data-gid="' + escHtml(gid) + '" aria-label="Gap ' + escHtml(letter) + '"></button>';
+        });
+        html += '<div class="dialogue-turn"><span class="speaker">' + escHtml(turn.sp) + ':</span>' + rendered + '</div>';
+      });
+    } else if (ex.type === 'transform') {
+      html += '<div class="example-box">' +
+        '<div class="example-label">Example</div>' +
+        '<div class="t-sentence">' + escHtml(ex.example.first) + '</div>' +
+        '<div class="kw-pill">' + escHtml(ex.example.kw) + '</div>' +
+        '<div class="t-sentence">' + escHtml(ex.example.before) + '<strong>' + escHtml(ex.example.answer) + '</strong>' + escHtml(ex.example.after) + '</div>' +
+        '</div>';
+
+      var ord4 = getStableOrder('ex4', ex.items.length);
+      html += '<ol class="item-list focus-scope">';
+      ord4.forEach(function (origIdx, pos) {
+        var it = ex.items[origIdx];
+        var wcId = 'wc-' + it.id.replace('.', '-');
+        html += '<li class="q' + (pos === 0 ? ' q-active' : '') + '">' +
+          '<div class="t-sentence"><span class="item-num">' + (pos + 1) + '.</span>' + escHtml(it.first) + '</div>' +
+          '<div class="kw-pill">' + escHtml(it.kw) + '</div>' +
+          '<div class="t-sentence">' + fillGaps(it.second, it.id, 'wide') + '</div>' +
+          '<div id="' + wcId + '" class="word-counter"></div>' +
+          '</li>';
+      });
+      html += '</ol>';
+    } else if (ex.type === 'cloze') {
+      html += '<div class="cloze-title">' + escHtml(ex.titleText) + '</div>' +
+        '<div class="cloze-byline">' + escHtml(ex.byline) + '</div>';
+      ex.paragraphs.forEach(function (p) {
+        html += '<p class="cloze-para">' + fillGaps(p, '5', '') + '</p>';
+      });
+    }
+
+    host.innerHTML = html;
+    wireExerciseInteractions(ex);
+    updateFootCounter();
+    window.scrollTo(0, 0);
+  }
+
+  function wireExerciseInteractions(ex) {
+    var host = document.getElementById('exercise-host');
+
+    // Visual Shield: Focus Mode activation on click / focusin
+    if (ex.focusMode) {
+      var scope = host.querySelector('.focus-scope');
+      if (scope) {
+        var activateQ = function (target) {
+          var q = target && target.closest ? target.closest('.q') : null;
+          if (!q || !scope.contains(q)) return;
+          if (!q.classList.contains('q-active')) {
+            scope.querySelectorAll('.q.q-active').forEach(function (el) { el.classList.remove('q-active'); });
+            q.classList.add('q-active');
+          }
+        };
+        scope.addEventListener('click', function (e) { activateQ(e.target); });
+        scope.addEventListener('focusin', function (e) { activateQ(e.target); });
+      }
+    }
+
+    // Text inputs + anti-paste + desktop burst-typing detector
+    var inputs = host.querySelectorAll('input[data-id]');
+    inputs.forEach(function (inp) {
+      var id = inp.getAttribute('data-id');
+      var prevLen = inp.value.length;
+
+      inp.addEventListener('paste', function (e) {
+        e.preventDefault();
+        recordPaste();
+      });
+      inp.addEventListener('drop', function (e) {
+        e.preventDefault();
+        recordPaste();
+      });
+      inp.addEventListener('beforeinput', function (e) {
+        var itype = e.inputType || '';
+        if (itype === 'insertFromPaste' || itype === 'insertFromDrop' || itype === 'insertFromYank') {
+          e.preventDefault();
+          recordPaste();
+        }
+      });
+
+      inp.addEventListener('input', function () {
+        var curLen = inp.value.length;
+        // Desktop-only burst-typing detector (never triggers on touch swipe keyboards)
+        if (!PRIMARY_TOUCH && (curLen - prevLen) >= 8) {
+          S.burstCount = (S.burstCount || 0) + 1;
+        }
+        prevLen = curLen;
+
+        S.answers[id] = inp.value;
+        saveProgress();
+        updateFootCounter();
+        if (ex.type === 'transform') updateWordCounter(id, inp.value);
+      });
+
+      if (ex.type === 'transform') {
+        updateWordCounter(id, inp.value);
+      }
+    });
+
+    // Exercise 3 Tap/Click Modal Picker
+    if (ex.type === 'chips') {
+      updateEx3Visuals(ex);
+      host.querySelectorAll('.gap-pick').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          openChipPicker(ex, btn.getAttribute('data-gid'));
+        });
+      });
+    }
+  }
+
+  /* =========================================================================
+     EXERCISE 3 MODAL PICKER
+     ========================================================================= */
+  function openChipPicker(ex, gid) {
+    activePickerGapId = gid;
+    var letter = gid.split('.')[1];
+    document.getElementById('picker-title').textContent = 'Choose a phrase for gap (' + letter + ')';
+
+    var currentCid = S.answers[gid] || '';
+    var usedBy = {};
+    ex.gapIds.forEach(function (otherId) {
+      if (otherId !== gid && S.answers[otherId]) {
+        usedBy[S.answers[otherId]] = otherId.split('.')[1];
+      }
+    });
+
+    var boxOrd = getStableOrder('ex3_box', ex.box.length);
+    var listEl = document.getElementById('picker-list');
+    listEl.innerHTML = boxOrd.map(function (idx) {
+      var ch = ex.box[idx];
+      var isSel = ch.id === currentCid;
+      var usedLetter = usedBy[ch.id];
+      var cls = 'picker-opt' + (isSel ? ' selected' : '') + (usedLetter ? ' used-elsewhere' : '');
+      var badge = isSel ? '<span class="picker-badge">selected</span>'
+        : usedLetter ? '<span class="picker-badge">used in (' + escHtml(usedLetter) + ')</span>' : '';
+      return '<button type="button" class="' + cls + '" data-cid="' + escHtml(ch.id) + '">' +
+        '<span>' + escHtml(ch.label) + '</span>' + badge + '</button>';
+    }).join('');
+
+    listEl.querySelectorAll('.picker-opt').forEach(function (optBtn) {
+      optBtn.addEventListener('click', function () {
+        var chosenCid = optBtn.getAttribute('data-cid');
+        S.answers[activePickerGapId] = chosenCid;
+        saveProgress();
+        updateEx3Visuals(ex);
+        updateFootCounter();
+        closeChipPicker();
+      });
+    });
+
+    var clearBtn = document.getElementById('picker-clear');
+    clearBtn.style.display = currentCid ? 'block' : 'none';
+    document.getElementById('picker-modal').classList.add('open');
+  }
+
+  function closeChipPicker() {
+    document.getElementById('picker-modal').classList.remove('open');
+    activePickerGapId = null;
+  }
+
+  document.getElementById('picker-clear').addEventListener('click', function () {
+    if (!activePickerGapId) return;
+    delete S.answers[activePickerGapId];
+    saveProgress();
+    updateEx3Visuals(DATA[2]);
+    updateFootCounter();
+    closeChipPicker();
+  });
+  document.getElementById('picker-cancel').addEventListener('click', closeChipPicker);
+  document.getElementById('picker-modal').addEventListener('click', function (e) {
+    if (e.target === this) closeChipPicker();
+  });
+
+  /* =========================================================================
+     ONE-WAY NAVIGATION CONFIRMATION MODAL
+     ========================================================================= */
+  function openAdvanceModal() {
+    var ex = DATA[S.exIndex];
+    var ids = getExerciseIds(ex);
+    var emptyCount = 0;
+    ids.forEach(function (id) {
+      if (String(S.answers[id] || '').trim() === '') emptyCount++;
+    });
+
+    var isLast = S.exIndex === DATA.length - 1;
+    document.getElementById('modal-title').textContent = isLast
+      ? 'Finish and submit your test?'
+      : 'Move to Exercise ' + (ex.num + 1) + '?';
+    document.getElementById('modal-confirm').textContent = isLast ? 'Finish and submit' : 'Continue';
+
+    var msg = isLast
+      ? 'Once submitted, you cannot return or edit your answers.'
+      : 'You cannot go back to Exercise ' + ex.num + ' after continuing.';
+    if (emptyCount > 0) {
+      msg = 'You still have ' + emptyCount + ' unanswered ' + (emptyCount === 1 ? 'item' : 'items') + ' on this page. ' + msg;
+    }
+    document.getElementById('modal-body').textContent = msg;
+    document.getElementById('confirm-modal').classList.add('open');
+  }
+
+  function closeAdvanceModal() {
+    document.getElementById('confirm-modal').classList.remove('open');
+  }
+
+  document.getElementById('btn-next').addEventListener('click', openAdvanceModal);
+  document.getElementById('modal-cancel').addEventListener('click', closeAdvanceModal);
+  document.getElementById('confirm-modal').addEventListener('click', function (e) {
+    if (e.target === this) closeAdvanceModal();
+  });
+  document.getElementById('modal-confirm').addEventListener('click', function () {
+    closeAdvanceModal();
+    flushScreenTime();
+    if (S.exIndex < DATA.length - 1) {
+      S.exIndex++;
+      saveProgress();
+      renderExercise();
+    } else {
+      submitTest(false);
+    }
+  });
+
+  /* =========================================================================
+     TIMER (STRICTLY FROM S.startedAt, SURVIVES RELOAD, 5-MIN WARNING)
+     ========================================================================= */
+  function startTimer() {
+    if (timerHandle) clearInterval(timerHandle);
+    var deadline = S.startedAt + CONFIG.MINUTES * 60000;
+    var display = document.getElementById('timer-display');
+    var warnBanner = document.getElementById('time-warn');
+
+    function tick() {
+      var remMs = deadline - Date.now();
+      if (remMs <= 0) {
+        display.textContent = '00:00';
+        display.classList.add('urgent');
+        clearInterval(timerHandle);
+        timerHandle = null;
+        submitTest(true);
+        return;
+      }
+      var totalSec = Math.ceil(remMs / 1000);
+      var mins = Math.floor(totalSec / 60);
+      var secs = totalSec % 60;
+      display.textContent = pad2(mins) + ':' + pad2(secs);
+      var isUrgent = totalSec <= 300;
+      display.classList.toggle('urgent', isUrgent);
+      warnBanner.classList.toggle('visible', isUrgent);
+    }
+
+    tick();
+    timerHandle = setInterval(tick, 1000);
+  }
+
+  /* =========================================================================
+     ANTI-CHEAT WEB v2.2 (WITH iPAD FIX) & VISUAL SHIELD VEIL
+     ========================================================================= */
+  function isTestingActive() {
+    return document.body.classList.contains('testing') && !submitting && !!S;
+  }
+
+  function recordPaste() {
+    if (!isTestingActive()) return;
+    S.pasteCount = (S.pasteCount || 0) + 1;
+    saveProgress();
+  }
+
+  function recordCopy() {
+    if (!isTestingActive()) return;
+    S.copyCount = (S.copyCount || 0) + 1;
+    saveProgress();
+  }
+
+  function startAway() {
+    if (!isTestingActive()) return;
+    document.body.classList.add('blurred');
+    if (!awayStartedAt) {
+      awayStartedAt = Date.now();
+    }
+  }
+
+  function endAway() {
+    document.body.classList.remove('blurred');
+    if (!isTestingActive() || !awayStartedAt) return;
+    var now = Date.now();
+    var dur = now - awayStartedAt;
+    var startTs = awayStartedAt;
+    awayStartedAt = 0;
+
+    // Ignore pagehide reload flickers (< 700 ms) and brief glitches (< AWAY_MIN_MS)
+    if (pageHiddenAt && Math.abs(startTs - pageHiddenAt) < 700) return;
+    if (dur < CONFIG.AWAY_MIN_MS) return;
+
+    if (!Array.isArray(S.awayEvents)) S.awayEvents = [];
+    if (S.awayEvents.length < 40) {
+      S.awayEvents.push({ at: startTs, ms: dur });
+    }
+    saveProgress();
+    document.getElementById('focus-warn').classList.add('visible');
+  }
+
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) {
+      startAway();
+    } else {
+      endAway();
+    }
+  });
+
+  // Desktop only (!PRIMARY_TOUCH): attach privacy veil + away tracker to window.blur/focus
+  if (!PRIMARY_TOUCH) {
+    window.addEventListener('blur', startAway);
+    window.addEventListener('focus', endAway);
+  }
+
+  window.addEventListener('pagehide', function () {
+    pageHiddenAt = Date.now();
+    flushScreenTime();
+    saveProgress();
+  });
+
+  // iPad-safe physical orientation & Split View / window narrowing check
+  function isPhysLandscape() {
+    if (screen.orientation && typeof screen.orientation.type === 'string') {
+      return screen.orientation.type.indexOf('landscape') === 0;
+    }
+    if (typeof window.orientation === 'number') {
+      return Math.abs(window.orientation) === 90;
+    }
+    return (screen.width || 0) > (screen.height || 0);
+  }
+
+  function checkSplit(force) {
+    if (!isTestingActive()) return;
+    var curW = window.innerWidth;
+    if (!force && Math.abs(curW - lastResizeW) < 20) return;
+    lastResizeW = curW;
+
+    var sw = screen.width || 0;
+    var sh = screen.height || 0;
+    if (!sw || !sh) return;
+    var physW = isPhysLandscape() ? Math.max(sw, sh) : Math.min(sw, sh);
+
+    var isNarrow = false;
+    if (physW >= 600 && (curW / physW) <= 0.65) {
+      isNarrow = true;
+    }
+    if (!PRIMARY_TOUCH && S.initWinW >= 900 && (curW / S.initWinW) <= 0.68) {
+      isNarrow = true;
+    }
+
+    if (isNarrow && Date.now() - splitLoggedAt > 10000) {
+      splitLoggedAt = Date.now();
+      S.splitCount = (S.splitCount || 0) + 1;
+      saveProgress();
+    }
+  }
+
+  function checkDevTools() {
+    if (!isTestingActive() || PRIMARY_TOUCH) return;
+    var wDiff = Math.abs((window.outerWidth || 0) - (window.innerWidth || 0));
+    var hDiff = Math.abs((window.outerHeight || 0) - (window.innerHeight || 0));
+    if ((wDiff > 180 || hDiff > 220) && Date.now() - devtoolsLoggedAt > 15000) {
+      devtoolsLoggedAt = Date.now();
+      S.devtoolsCount = (S.devtoolsCount || 0) + 1;
+      saveProgress();
+    }
+  }
+
+  window.addEventListener('resize', function () {
+    checkSplit(false);
+    checkDevTools();
+  });
+  window.addEventListener('orientationchange', function () {
+    setTimeout(function () {
+      lastResizeW = window.innerWidth;
+      checkSplit(true);
+    }, 260);
+  });
+
+  // Block copy / cut / drag / contextmenu / print / hotkeys
+  var testScreenEl = document.getElementById('screen-test');
+  ['copy', 'cut', 'dragstart', 'contextmenu'].forEach(function (evName) {
+    testScreenEl.addEventListener(evName, function (e) {
+      if (!isTestingActive()) return;
+      var tag = e.target && e.target.tagName;
+      if ((evName === 'copy' || evName === 'cut') && (tag === 'INPUT' || tag === 'TEXTAREA')) {
+        // Still block and log copying/cutting during test
+      }
+      e.preventDefault();
+      recordCopy();
+    });
+  });
+
+  window.addEventListener('beforeprint', function () {
+    if (!isTestingActive()) return;
+    S.printCount = (S.printCount || 0) + 1;
+    saveProgress();
+  });
+
+  document.addEventListener('keydown', function (e) {
+    // Allow Escape to close open modals
+    if (e.key === 'Escape') {
+      closeChipPicker();
+      closeAdvanceModal();
+      return;
+    }
+    if (!isTestingActive()) return;
+
+    var key = (e.key || '').toLowerCase();
+    var ctrlOrCmd = e.ctrlKey || e.metaKey;
+
+    // F12
+    if (e.key === 'F12') {
+      e.preventDefault();
+      S.devtoolsCount = (S.devtoolsCount || 0) + 1;
+      saveProgress();
+      return;
+    }
+
+    // Ctrl/Cmd + Shift + I / J / C  OR  Cmd + Option + I / J / C / U
+    if ((ctrlOrCmd && e.shiftKey && (key === 'i' || key === 'j' || key === 'c')) ||
+        (e.metaKey && e.altKey && (key === 'i' || key === 'j' || key === 'c' || key === 'u'))) {
+      e.preventDefault();
+      S.devtoolsCount = (S.devtoolsCount || 0) + 1;
+      saveProgress();
+      return;
+    }
+
+    // Ctrl/Cmd + P / S / U
+    if (ctrlOrCmd && (key === 'p' || key === 's' || key === 'u')) {
+      e.preventDefault();
+      if (key === 'u') S.devtoolsCount = (S.devtoolsCount || 0) + 1;
+      else S.printCount = (S.printCount || 0) + 1;
+      saveProgress();
+      return;
+    }
+
+    // Ctrl/Cmd + C / X / V
+    if (ctrlOrCmd && (key === 'c' || key === 'x' || key === 'v')) {
+      e.preventDefault();
+      if (key === 'v') recordPaste();
+      else recordCopy();
+    }
+  });
+
+  /* =========================================================================
+     INTEGRITY SCORE REPORT (PLAIN EVERYDAY RUSSIAN, NO JARGON, NO ZEROS)
+     ========================================================================= */
+  function buildIntegrityReport() {
+    var notes = [];
+
+    var aways = Array.isArray(S.awayEvents) ? S.awayEvents : [];
+    if (aways.length > 0) {
+      var totalAwayMs = 0;
+      var listStr = aways.slice(0, 12).map(function (ev) {
+        totalAwayMs += (ev.ms || 0);
+        return fmtHM(ev.at) + ' (на ' + fmtDurSec((ev.ms || 0) / 1000) + ')';
+      }).join(', ');
+      if (aways.length > 12) {
+        for (var i = 12; i < aways.length; i++) totalAwayMs += (aways[i].ms || 0);
+        listStr += ' и ещё ' + (aways.length - 12);
+      }
+      notes.push('\u2022 Уходил со страницы теста ' + pluralRaz(aways.length) +
+        ' (всего на ' + fmtDurSec(totalAwayMs / 1000) + '): ' + listStr);
+    }
+
+    if ((S.pasteCount || 0) > 0) {
+      notes.push('\u2022 Пытался вставить текст из буфера обмена (' + pluralRaz(S.pasteCount) + ')');
+    }
+
+    if ((S.copyCount || 0) > 0) {
+      notes.push('\u2022 Пытался скопировать текст заданий или открыть контекстное меню (' + pluralRaz(S.copyCount) + ')');
+    }
+
+    if ((S.printCount || 0) > 0) {
+      notes.push('\u2022 Пытался распечатать или сохранить страницу теста (' + pluralRaz(S.printCount) + ')');
+    }
+
+    if ((S.splitCount || 0) > 0) {
+      notes.push('\u2022 Сужал окно браузера (возможно, открывал второе окно рядом)');
+    }
+
+    if ((S.devtoolsCount || 0) > 0) {
+      notes.push('\u2022 Пытался открыть инструменты разработчика браузера');
+    }
+
+    if (!PRIMARY_TOUCH && (S.burstCount || 0) > 0) {
+      notes.push('\u2022 Вводил длинные фрагменты текста мгновенно (' + pluralRaz(S.burstCount) + ')');
+    }
+
+    if ((S.reloads || 0) >= 2) {
+      notes.push('\u2022 Перезагружал страницу теста несколько раз (' + pluralRaz(S.reloads) + ')');
+    }
+
+    var flags = notes.length;
+    var lines = [];
+
+    if (flags === 0) {
+      lines.push('ИТОГ: Нарушений не замечено.');
+    } else if (flags <= 2) {
+      lines.push('ИТОГ: Есть мелкие замечания (' + flags + ') \u2014 стоит взглянуть.');
+    } else {
+      lines.push('ИТОГ: Высокий риск списывания (' + flags + ') \u2014 нужна проверка учителя.');
+    }
+
+    if (flags > 0) {
+      lines.push('ЧТО ПОДОЗРИТЕЛЬНОГО ДЕЛАЛ УЧЕНИК:');
+      notes.forEach(function (n) { lines.push(n); });
+    }
+
+    if ((S.reloads || 0) === 1) {
+      lines.push('Примечание: страница перезагружалась 1 раз \u2014 само по себе не считается нарушением.');
+    }
+
+    var elapsedMin = Math.max(1, Math.min(CONFIG.MINUTES, Math.round((S.submittedAt - S.startedAt) / 60000)));
+    var autoSuffix = S.autoSubmitted ? ', автоотправка по таймеру' : '';
+    lines.push('Время: ' + fmtDate(S.startedAt) + ', с ' + fmtHM(S.startedAt) + ' до ' + fmtHM(S.submittedAt) +
+      ' (' + elapsedMin + ' мин из ' + CONFIG.MINUTES + autoSuffix + ')');
+
+    var perEx = [];
+    for (var eIdx = 0; eIdx < DATA.length; eIdx++) {
+      perEx.push('№' + (eIdx + 1) + ' \u2014 ' + fmtExMs(S.screenMs[eIdx]));
+    }
+    lines.push('По заданиям: ' + perEx.join(' \u00b7 '));
+    lines.push('Устройство: ' + detectDeviceInfo() + ' \u00b7 попытка #' + (S.attempt || 1));
+
+    return lines.join('\n');
+  }
+
+  /* =========================================================================
+     PAYLOAD BUILDER (OPTION B: ZKV1B64) & TRIPLE-ROUTE GOOGLE FORM DELIVERY
+     ========================================================================= */
+  function buildSubmissionPayload() {
+    var cleanAns = {};
+    DATA.forEach(function (ex) {
+      getExerciseIds(ex).forEach(function (id) {
+        var v = String(S.answers[id] || '').trim();
+        if (v !== '') cleanAns[id] = v;
+      });
+    });
+
+    var jsonObj = {
+      zkv: 1,
+      test: CONFIG.TEST_ID,
+      ans: cleanAns
+    };
+    var encoded = 'ZKV1B64:' + encodeUtf8Base64(JSON.stringify(jsonObj));
+    lastEncodedToken = encoded;
+
+    return {
+      firstName: S.firstName,
+      surname: S.surname,
+      group: S.group,
+      testScore: 'Ожидает проверки',
+      testErrors: encoded,
+      integrity: buildIntegrityReport(),
+      submittedAt: S.submittedAt
+    };
+  }
+
+  function buildUrlParams(p) {
+    var u = new URLSearchParams();
+    u.append(CONFIG.ENTRY.firstName, p.firstName);
+    u.append(CONFIG.ENTRY.surname, p.surname);
+    u.append(CONFIG.ENTRY.group, p.group);
+    u.append(CONFIG.ENTRY.testScore, p.testScore);
+    u.append(CONFIG.ENTRY.testErrors, p.testErrors);
+    u.append(CONFIG.ENTRY.integrity, p.integrity);
+    return u;
+  }
+
+  function postViaFetch(p) {
+    var params = buildUrlParams(p);
+    return new Promise(function (resolve, reject) {
+      var done = false;
+      var t = setTimeout(function () {
+        if (!done) { done = true; reject(new Error('timeout')); }
+      }, 4500);
+      fetch(CONFIG.FORM_ACTION, {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+        body: params.toString()
+      }).then(function () {
+        if (!done) { done = true; clearTimeout(t); resolve(); }
+      }).catch(function (err) {
+        if (!done) { done = true; clearTimeout(t); reject(err); }
+      });
+    });
+  }
+
+  function postViaIframe(p) {
+    return new Promise(function (resolve, reject) {
+      try {
+        var iframe = document.getElementById('gfsink');
+        if (!iframe) {
+          iframe = document.createElement('iframe');
+          iframe.id = 'gfsink';
+          iframe.name = 'gfsink';
+          iframe.style.display = 'none';
+          document.body.appendChild(iframe);
+        }
+
+        var form = document.createElement('form');
+        form.method = 'POST';
+        form.action = CONFIG.FORM_ACTION;
+        form.target = 'gfsink';
+        form.style.display = 'none';
+
+        var pairs = [
+          [CONFIG.ENTRY.firstName, p.firstName],
+          [CONFIG.ENTRY.surname, p.surname],
+          [CONFIG.ENTRY.group, p.group],
+          [CONFIG.ENTRY.testScore, p.testScore],
+          [CONFIG.ENTRY.testErrors, p.testErrors],
+          [CONFIG.ENTRY.integrity, p.integrity]
+        ];
+        pairs.forEach(function (kv) {
+          var inp = document.createElement('input');
+          inp.type = 'hidden';
+          inp.name = kv[0];
+          inp.value = kv[1];
+          form.appendChild(inp);
+        });
+
+        var settled = false;
+        var finish = function () {
+          if (settled) return;
+          settled = true;
+          setTimeout(function () {
+            if (form.parentNode) form.parentNode.removeChild(form);
+          }, 400);
+          resolve();
+        };
+
+        iframe.onload = finish;
+        setTimeout(finish, 4000);
+        document.body.appendChild(form);
+        form.submit();
+      } catch (err) {
+        reject(err);
+      }
+    });
+  }
+
+  function pauseMs(ms) {
+    return new Promise(function (resolve) { setTimeout(resolve, ms); });
+  }
+
+  function deliverTripleRoute(p) {
+    if (typeof navigator !== 'undefined' && navigator.onLine === false) {
+      return Promise.reject(new Error('offline'));
+    }
+    if (typeof fetch !== 'function') {
+      return postViaIframe(p);
+    }
+    return postViaFetch(p)
+      .catch(function () { return pauseMs(1500).then(function () { return postViaFetch(p); }); })
+      .catch(function () { return postViaIframe(p); });
+  }
+
+  function finalizeSuccess(p) {
+    safeSet(CONFIG.STORE_DONE, JSON.stringify({
+      firstName: p.firstName,
+      surname: p.surname,
+      group: p.group,
+      submittedAt: p.submittedAt
+    }));
+    safeDel(CONFIG.STORE_PROG);
+    safeDel(CONFIG.STORE_PEND);
+    document.getElementById('done-meta').textContent =
+      p.firstName + ' ' + p.surname + ' (' + p.group + ') \u00b7 ' + fmtDate(p.submittedAt) + ', ' + fmtHM(p.submittedAt);
+    showScreen('done');
+  }
+
+  function submitTest(isAuto) {
+    if (submitting) return;
+    submitting = true;
+    closeAdvanceModal();
+    closeChipPicker();
+    if (timerHandle) {
+      clearInterval(timerHandle);
+      timerHandle = null;
+    }
+
+    flushScreenTime();
+    S.autoSubmitted = !!isAuto;
+    if (!S.submittedAt) S.submittedAt = Date.now();
+    lastPayload = buildSubmissionPayload();
+    safeSet(CONFIG.STORE_PEND, JSON.stringify(lastPayload));
+    showScreen('sending');
+
+    deliverTripleRoute(lastPayload)
+      .then(function () {
+        finalizeSuccess(lastPayload);
+      })
+      .catch(function () {
+        submitting = false;
+        showScreen('failed');
+      });
+  }
+
+  /* =========================================================================
+     RECOVERY SCREEN: TRY AGAIN & COPY MY ANSWERS (OPTION B TOKEN)
+     ========================================================================= */
+  document.getElementById('btn-retry').addEventListener('click', function () {
+    if (!lastPayload) return;
+    submitting = true;
+    showScreen('sending');
+    deliverTripleRoute(lastPayload)
+      .then(function () {
+        finalizeSuccess(lastPayload);
+      })
+      .catch(function () {
+        submitting = false;
+        showScreen('failed');
+      });
+  });
+
+  function buildFallbackCopyText(p) {
+    return [
+      'Test: ' + CONFIG.TEST_TITLE,
+      'Student: ' + p.surname + ' ' + p.firstName,
+      'Group: ' + p.group,
+      'Time: ' + fmtDate(p.submittedAt) + ', ' + fmtHM(p.submittedAt),
+      p.testErrors,
+      '',
+      p.integrity
+    ].join('\n');
+  }
+
+  function openManualCopyModal(txt) {
+    var ta = document.getElementById('copy-modal-ta');
+    ta.value = txt;
+    document.getElementById('copy-modal').classList.add('open');
+    setTimeout(function () { ta.focus(); ta.select(); }, 50);
+  }
+
+  document.getElementById('btn-copy-ans').addEventListener('click', function () {
+    if (!lastPayload) return;
+    var txt = buildFallbackCopyText(lastPayload);
+    var fb = document.getElementById('copy-feedback');
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(function () {
+        fb.textContent = 'Your answer code has been copied. Send it to your teacher.';
+      }).catch(function () {
+        openManualCopyModal(txt);
+      });
+    } else {
+      try {
+        var ta = document.createElement('textarea');
+        ta.value = txt;
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = document.execCommand('copy');
+        document.body.removeChild(ta);
+        if (ok) fb.textContent = 'Your answer code has been copied. Send it to your teacher.';
+        else openManualCopyModal(txt);
+      } catch (e) {
+        openManualCopyModal(txt);
+      }
+    }
+  });
+
+  document.getElementById('copy-modal-select').addEventListener('click', function () {
+    var ta = document.getElementById('copy-modal-ta');
+    ta.focus();
+    ta.select();
+  });
+  document.getElementById('copy-modal-close').addEventListener('click', function () {
+    document.getElementById('copy-modal').classList.remove('open');
+  });
+
+  /* =========================================================================
+     START FORM & INITIALIZATION
+     ========================================================================= */
+  document.getElementById('start-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var first = document.getElementById('inp-first').value.trim();
+    var last = document.getElementById('inp-last').value.trim();
+    var group = document.getElementById('inp-group').value.trim();
+    var errEl = document.getElementById('start-err');
+
+    if (!first || !last || !group) {
+      errEl.textContent = 'Please fill in your first name, surname, and group.';
+      return;
+    }
+    errEl.textContent = '';
+
+    var prevAtt = parseInt(safeGet(CONFIG.STORE_ATT) || '0', 10) || 0;
+    var nextAtt = prevAtt + 1;
+    safeSet(CONFIG.STORE_ATT, String(nextAtt));
+
+    S = freshState();
+    S.firstName = first;
+    S.surname = last;
+    S.group = group;
+    S.attempt = nextAtt;
+    S.startedAt = Date.now();
+    S.initWinW = window.innerWidth;
+
+    saveProgress();
+    showScreen('test');
+    renderExercise();
+    startTimer();
+    checkSplit(true);
+  });
+
+  function init() {
+    // Teacher reset hook: ?teacher=reset
+    try {
+      var params = new URLSearchParams(window.location.search);
+      if (params.get(CONFIG.RESET_PARAM) === CONFIG.RESET_VALUE) {
+        safeDel(CONFIG.STORE_PROG);
+        safeDel(CONFIG.STORE_DONE);
+        safeDel(CONFIG.STORE_PEND);
+        if (window.history && window.history.replaceState) {
+          window.history.replaceState(null, '', window.location.pathname + window.location.hash);
+        }
+        showScreen('start');
+        return;
+      }
+    } catch (e) {}
+
+    // Pending unsent submission from earlier network drop?
+    var pendRaw = safeGet(CONFIG.STORE_PEND);
+    if (pendRaw) {
+      try {
+        lastPayload = JSON.parse(pendRaw);
+        showScreen('sending');
+        deliverTripleRoute(lastPayload)
+          .then(function () { finalizeSuccess(lastPayload); })
+          .catch(function () { showScreen('failed'); });
+        return;
+      } catch (e) {
+        safeDel(CONFIG.STORE_PEND);
+      }
+    }
+
+    // Already completed?
+    var doneRaw = safeGet(CONFIG.STORE_DONE);
+    if (doneRaw) {
+      try {
+        var done = JSON.parse(doneRaw);
+        document.getElementById('blocked-meta').textContent =
+          (done.firstName || '') + ' ' + (done.surname || '') +
+          (done.group ? ' (' + done.group + ')' : '') +
+          (done.submittedAt ? ' \u00b7 ' + fmtDate(done.submittedAt) + ', ' + fmtHM(done.submittedAt) : '');
+        showScreen('blocked');
+        return;
+      } catch (e) {}
+    }
+
+    // Resume saved in-progress attempt?
+    var progRaw = safeGet(CONFIG.STORE_PROG);
+    if (progRaw) {
+      try {
+        var prog = JSON.parse(progRaw);
+        if (prog && prog.startedAt) {
+          S = freshState();
+          Object.keys(S).forEach(function (k) {
+            if (prog[k] !== undefined) S[k] = prog[k];
+          });
+          S.exIndex = Math.max(0, Math.min(DATA.length - 1, Number(S.exIndex) || 0));
+          S.reloads = (Number(S.reloads) || 0) + 1;
+          saveProgress();
+
+          if (Date.now() >= S.startedAt + CONFIG.MINUTES * 60000) {
+            submitTest(true);
+            return;
+          }
+          showScreen('test');
+          if ((S.awayEvents || []).length > 0) {
+            document.getElementById('focus-warn').classList.add('visible');
+          }
+          renderExercise();
+          startTimer();
+          checkSplit(true);
+          return;
+        }
+      } catch (e) {}
+    }
+
+    showScreen('start');
+  }
+
+  init();
+})();
+</script>
+</body>
+</html>
